@@ -1,0 +1,40 @@
+# Python
+venv/
+.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment & Secrets
+.env
+.env.*
+
+# Local SQLite database (contains user records & history)
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated ML model artifacts
+*.pkl
+
+# Large dataset (place in backend/ locally; remove this line if you want to track it)
+backend/upi_transactions_2024.csv
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

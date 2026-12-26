@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #0F172A;
+  --color-dark-card: #1E293B;
+  --color-dark-glow: #38BDF8;
+  --color-dark-accent: #8B5CF6;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-gray-100 min-h-screen font-sans;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-dark-card/20 backdrop-blur-lg border border-gray-700/50 shadow-xl;
+  }
+  
+  .neon-text {
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5), 0 0 20px rgba(56, 189, 248, 0.3);
+  }
+
+  .form-input {
+    @apply w-full bg-dark-bg border border-gray-600 rounded-lg p-2 text-white outline-none focus:border-dark-glow transition-colors;
+  }
+}
